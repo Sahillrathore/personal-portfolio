@@ -53,7 +53,7 @@ const Taskbar = () => {
       </a>
 
       <a
-        href="https://www.instagram.com/sahill_rathore"
+        href="https://www.instagram.com/saahil.raw"
         target="_blank"
         rel="noopener noreferrer"
         className="rounded-full text-white bg-[#282828] p-2 transition-transform duration-300 ease-in-out hover:-translate-y-2 hover:scale-105"
