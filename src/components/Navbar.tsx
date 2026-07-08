@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import CommandMenu from "./CommandMenu";
 import { GitHubIcon } from "@/app/icons/Githubicon";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 const Navbar: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false);
@@ -43,9 +44,9 @@ setIsCommandMenuOpen
     <>
       <div className="border-b-2 border-[#1C1C1F] bg-black">
         <div className="flex items-center justify-between px-4 py-4 sm:px-6">
-          <p className="font-space-grotesk-700 font-sans text-lg font-semibold text-white sm:text-xl">
+          <Link href="/" className="font-space-grotesk-700 font-sans text-lg font-semibold text-white sm:text-xl">
             @Sahillrathore
-          </p>
+          </Link>
 
           <div className="flex items-center gap-3 sm:gap-6 lg:gap-8">
             <div className="hidden items-center gap-6 md:flex lg:gap-8">

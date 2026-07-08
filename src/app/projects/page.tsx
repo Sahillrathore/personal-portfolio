@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import { ExternalLink, Github, ArrowLeft } from "lucide-react";
 import { GitHubIcon } from "../icons/Githubicon";
 import Link from "next/link";
+import Navbar from "@/components/Navbar";
 
 const ProjectsPage = () => {
   const [selectedCategory, setSelectedCategory] = useState("all");
@@ -14,6 +15,8 @@ const ProjectsPage = () => {
     // { id: "freelance", name: "Freelance" },
     { id: "frontend", name: "Frontend" },
     { id: "android", name: "Android" },
+    { id: "shopify", name: "Shopify" },
+    // { id: "freelance", name: "Freelance" },
   ];
 
   const projects = [
@@ -89,10 +92,34 @@ const ProjectsPage = () => {
       live: "https://forgetnot.netlify.app",
     },
     {
+      id: 70,
+      title: "Venue Original",
+      description:
+        "A Clothing E-commerce website made in Shopify with custom features and functionalities.",
+      category: "shopify",
+      technologies: ["shopify", "TailwindCSS", "Razorpay", "Themes"],
+      year: "2025",
+      image: "/venue-mockup.png",
+      // github: "Sahillrathore/password-manager",
+      live: "https://venueoriginal.com",
+    },
+    {
+      id: 80,
+      title: "Tee Theory",
+      description:
+        "A Clothing E-commerce website made in Shopify with custom features and functionalities.",
+      category: "shopify",
+      technologies: ["shopify", "TailwindCSS", "Razorpay", "Themes"],
+      year: "2026",
+      image: "/tee-mockup.png",
+      // github: "Sahillrathore/password-manager",
+      live: "https://teetheory.shop",
+    },
+    {
       id: 4,
       title: "Moose Type",
       description:
-      "A simple typing website to test your speed.",
+        "A simple typing website to test your speed.",
       category: "frontend",
       technologies: ["React", "Tailwind CSS"],
       year: "2025",
@@ -166,7 +193,9 @@ const ProjectsPage = () => {
 
   return (
     <div className="font-space-grotesk mx-auto bg-black bg-[repeating-linear-gradient(45deg,#000_0px,#000_7px,#1C1C1F_7px,#1C1C1F_8px)]">
-      <div className="mx-auto w-[80%] border-r-2 border-l-2 border-[#1C1C1F] bg-black text-white">
+
+      <div className="mx-auto sm:w-[80%] border-r-2 border-l-2 border-[#1C1C1F] bg-black text-white">
+        <Navbar />
         <div className="border-b border-[#1C1C1F]">
           <div className="mx-auto max-w-5xl px-6 py-10">
             <div className="mb-6 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
@@ -186,17 +215,16 @@ const ProjectsPage = () => {
           </div>
         </div>
 
-        <div className="mx-auto max-w-6xl px-6 py-10 sm:max-w-[80%]">
-          <div className="mb-12 flex w-fit gap-1 rounded-full border border-[#2a2a2e] p-1  mx-auto">
+        <div className="mx-auto px-6 py-10 w-full sm:max-w-[80%]">
+          <div className="mb-12 flex flex-wrap sm:justify-start justify-center w-fit gap-1 rounded-full border border-[#2a2a2e] sm:p-1 px-4 py-2  mx-auto">
             {categories.map((category) => (
               <button
                 key={category.id}
                 onClick={() => setSelectedCategory(category.id)}
-                className={`font-space-grotesk-500 rounded-full px-2.5 py-1.5 text-xs transition-all duration-300 sm:px-4 sm:py-2 sm:text-sm ${
-                  selectedCategory === category.id
-                    ? "bg-[#1C1C1C] text-white"
-                    : "text-[#707070] hover:text-[#999]"
-                }`}
+                className={`font-space-grotesk-500 rounded-full px-2.5 py-1.5 text-xs transition-all duration-300 sm:px-4 sm:py-2 sm:text-sm ${selectedCategory === category.id
+                  ? "bg-[#1C1C1C] text-white"
+                  : "text-[#707070] hover:text-[#999]"
+                  }`}
               >
                 {category.name}
               </button>
