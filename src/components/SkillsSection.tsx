@@ -59,6 +59,12 @@ const skills = [
     ),
   },
   {
+    name: "MySQL",
+    icon: (
+      <img src="/mysql.png" alt="" />
+    ),
+  },
+  {
     name: "Firebase",
     icon: (
       <img src="/firebase.svg" alt="" />
