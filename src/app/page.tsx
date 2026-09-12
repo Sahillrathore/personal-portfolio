@@ -36,12 +36,26 @@ const page = () => {
               <Heading heading="Projects" showButton buttonLink="/projects" />
               <ProjectsSection />
               <Separator />
-              <Heading heading="1+ Year of Experience" />
+              <Heading heading="2+ Year of Experience" />
+              <ExperienceSection
+                logo="/value4brand.png"
+                title="Value4Brand"
+                period="July 2026 - Present"
+                isOpen={true}
+                // link="https://conduitcommerce.com/"
+                type="Full Stack Developer"
+                highlights={[
+                  "Designed, developed, and deployed full-stack applications to enhance business workflows and user engagement.",
+                  "Created multiple in-house projects and software tools to increase the productivity and save time of multiple departments.",
+                  "Worked closely with clients and sales teams to align technical solutions with business objectives."
+                ]}
+                skills={["React JS", "JavaScript", "Tailwind", "API", "Context API", "Redux", "SQL", "CPanel", "React Native", "Figma", "Bootstrap", "NodeJS", "Express", "MongoDB", "Postman", "Razorpay", "Next.js"]}
+              />
               <ExperienceSection
                 logo="/storelogo.png"
                 title="Storeshoppy Pvt. Ltd"
-                period="Nov 2024 - Present"
-                isOpen={true}
+                period="Nov 2024 - July 2026"
+                // isOpen={true}
                 // link="https://conduitcommerce.com/"
                 type="Software Developer"
                 highlights={[
