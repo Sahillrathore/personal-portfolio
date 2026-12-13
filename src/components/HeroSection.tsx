@@ -23,7 +23,7 @@ const HeroSection = () => {
 
             <div className="mt-4 flex flex-wrap gap-3 sm:mt-6 md:mt-8">
               <a
-                href="https://drive.google.com/file/d/1VoQkVBacJ5fWgVymeVZ9Pe1sleDAlE9y/view?usp=sharing"
+                href="https://drive.google.com/file/d/1PJb3qW8BF8X6gfO7CHSg16mavxxR9CsV/view?usp=sharing"
                 target="_blank"
                 className="group inline-flex items-center gap-2 rounded-full border border-[#2A2A2A] bg-[#181818] px-5 py-3 text-sm text-gray-300 transition-all duration-300 hover:border-[#3A3A3A] hover:bg-[#1F1F1F] hover:text-white"
               >
